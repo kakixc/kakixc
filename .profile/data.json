@@ -1,13 +1,17 @@
 {
- "key": "5c17e37a",
+ "key": "b04e43a2",
  "stars": 5,
- "contributions": 87,
- "repos": 11,
+ "contributions": 90,
+ "repos": 12,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
    3012589
+  ],
+  [
+   "C#",
+   129402
   ],
   [
    "JavaScript",
@@ -28,10 +32,6 @@
   [
    "HTML",
    50956
-  ],
-  [
-   "C++",
-   5553
   ]
  ],
  "days": [
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 5,
     "day": 28,
     "today": true
    }
@@ -278,6 +278,24 @@
    "stars": 1,
    "language": "Python",
    "topics": []
+  },
+  {
+   "name": "PXLPresence",
+   "url": "https://github.com/kakixc/PXLPresence",
+   "text": "Local Windows 11 presence MCP for Codex, Claude Code, and Cursor, with AgentRing phone notifications.",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": [
+    "agentring",
+    "claude-code",
+    "codex",
+    "cursor",
+    "mcp",
+    "presence-detection",
+    "system-tray",
+    "windows-11"
+   ]
   },
   {
    "name": "space_site",
