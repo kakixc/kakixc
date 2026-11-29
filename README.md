@@ -10,7 +10,7 @@
 
 <a href="https://github.com/kakixc/PXLNET-Connect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pxlnet-connect-dark.svg"><img src="assets/project-pxlnet-connect-light.svg" width="49%" alt="PXLNET-Connect"></picture></a>&nbsp;<a href="https://github.com/kakixc/PXL-Cone-Launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pxl-cone-launcher-dark.svg"><img src="assets/project-pxl-cone-launcher-light.svg" width="49%" alt="PXL-Cone-Launcher"></picture></a>
 
-<a href="https://github.com/kakixc/pxl-meshtastic-firmware"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pxl-meshtastic-firmware-dark.svg"><img src="assets/project-pxl-meshtastic-firmware-light.svg" width="49%" alt="pxl-meshtastic-firmware"></picture></a>&nbsp;<a href="https://github.com/kakixc/autopolivalka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-autopolivalka-dark.svg"><img src="assets/project-autopolivalka-light.svg" width="49%" alt="autopolivalka"></picture></a>
+<a href="https://github.com/kakixc/pxl-meshtastic-firmware"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pxl-meshtastic-firmware-dark.svg"><img src="assets/project-pxl-meshtastic-firmware-light.svg" width="49%" alt="pxl-meshtastic-firmware"></picture></a>&nbsp;<a href="https://github.com/kakixc/PXLPresence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pxlpresence-dark.svg"><img src="assets/project-pxlpresence-light.svg" width="49%" alt="PXLPresence"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

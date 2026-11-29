@@ -1,7 +1,7 @@
 {
- "key": "bbab7f4f",
+ "key": "7cf298f4",
  "stars": 6,
- "contributions": 93,
+ "contributions": 95,
  "repos": 12,
  "followers": 1,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "C#",
-   129402
+   153536
   ],
   [
    "JavaScript",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 3,
+    "c": 5,
     "day": 29,
     "today": true
    },
@@ -178,13 +178,22 @@
    "topics": []
   },
   {
-   "name": "autopolivalka",
-   "url": "https://github.com/kakixc/autopolivalka",
-   "text": "Автоматическая система полива растений на Arduino с LCD-дисплеем, датчиками влажности почвы, уровня воды, температуры и воздуха.",
+   "name": "PXLPresence",
+   "url": "https://github.com/kakixc/PXLPresence",
+   "text": "Local Windows 11 presence MCP for Codex, Claude Code, and Cursor, with AgentRing phone notifications.",
    "fork": false,
-   "stars": 1,
-   "language": "C++",
-   "topics": []
+   "stars": 0,
+   "language": "C#",
+   "topics": [
+    "agentring",
+    "claude-code",
+    "codex",
+    "cursor",
+    "mcp",
+    "presence-detection",
+    "system-tray",
+    "windows-11"
+   ]
   }
  ],
  "all": [
