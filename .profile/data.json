@@ -1,7 +1,7 @@
 {
- "key": "3d612fd1",
+ "key": "edf51c5",
  "stars": 6,
- "contributions": 97,
+ "contributions": 101,
  "repos": 13,
  "followers": 1,
  "languages": [
@@ -14,16 +14,16 @@
    153536
   ],
   [
+   "Astro",
+   130050
+  ],
+  [
    "CSS",
-   114887
+   126505
   ],
   [
    "JavaScript",
-   114092
-  ],
-  [
-   "Astro",
-   96627
+   116408
   ],
   [
    "Python",
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 6,
     "day": 30,
     "today": true
    },
