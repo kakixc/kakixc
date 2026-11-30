@@ -1,8 +1,8 @@
 {
- "key": "47afe29e",
+ "key": "3d612fd1",
  "stars": 6,
- "contributions": 95,
- "repos": 12,
+ "contributions": 97,
+ "repos": 13,
  "followers": 1,
  "languages": [
   [
@@ -14,12 +14,16 @@
    153536
   ],
   [
-   "JavaScript",
-   105392
+   "CSS",
+   114887
   ],
   [
-   "CSS",
-   72824
+   "JavaScript",
+   114092
+  ],
+  [
+   "Astro",
+   96627
   ],
   [
    "Python",
@@ -28,10 +32,6 @@
   [
    "Java",
    69327
-  ],
-  [
-   "HTML",
-   50956
   ]
  ],
  "days": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 30,
     "today": true
    },
@@ -128,8 +128,8 @@
   ]
  ],
  "streak": {
-  "current": 4,
-  "longest": 4
+  "current": 5,
+  "longest": 5
  },
  "pins": [
   {
@@ -267,6 +267,21 @@
    "stars": 1,
    "language": "Python",
    "topics": []
+  },
+  {
+   "name": "pxl-site",
+   "url": "https://github.com/kakixc/pxl-site",
+   "text": "Двуязычный сайт PXL с каталогом приложений, релизами и PXL Playground",
+   "fork": false,
+   "stars": 0,
+   "language": "Astro",
+   "topics": [
+    "astro",
+    "github-pages",
+    "portfolio",
+    "pxl",
+    "typescript"
+   ]
   },
   {
    "name": "PXLPresence",
