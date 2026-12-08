@@ -1,5 +1,5 @@
 {
- "key": "ccb1b492",
+ "key": "9bba4f31",
  "stars": 6,
  "contributions": 126,
  "repos": 13,
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
