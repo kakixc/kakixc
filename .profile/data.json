@@ -1,5 +1,5 @@
 {
- "key": "c3e5f092",
+ "key": "1163f386",
  "stars": 7,
  "contributions": 135,
  "repos": 15,
@@ -153,7 +153,7 @@
    "url": "https://github.com/kakixc/PXL-Cone-Launcher",
    "text": "A modern Minecraft workspace and launcher based on PineconeMC.",
    "fork": true,
-   "stars": 2,
+   "stars": 3,
    "language": "C++",
    "topics": [
     "cpp",
@@ -207,6 +207,26 @@
  ],
  "all": [
   {
+   "name": "PXL-Cone-Launcher",
+   "url": "https://github.com/kakixc/PXL-Cone-Launcher",
+   "text": "A modern Minecraft workspace and launcher based on PineconeMC.",
+   "fork": true,
+   "stars": 3,
+   "language": "C++",
+   "topics": [
+    "cpp",
+    "linux",
+    "minecraft",
+    "minecraft-launcher",
+    "modpack",
+    "pineconemc",
+    "prismlauncher",
+    "prismlauncher-fork",
+    "windows",
+    "pxlcone"
+   ]
+  },
+  {
    "name": "PXLNET-Connect",
    "url": "https://github.com/kakixc/PXLNET-Connect",
    "text": "PXLNET Connect is an Android VPN client with VLESS, Hysteria2, XHTTP, Smart Routing, and Expressive DNS.",
@@ -224,26 +244,6 @@
     "vpn",
     "pxlnet",
     "pxlnet-connect"
-   ]
-  },
-  {
-   "name": "PXL-Cone-Launcher",
-   "url": "https://github.com/kakixc/PXL-Cone-Launcher",
-   "text": "A modern Minecraft workspace and launcher based on PineconeMC.",
-   "fork": true,
-   "stars": 2,
-   "language": "C++",
-   "topics": [
-    "cpp",
-    "linux",
-    "minecraft",
-    "minecraft-launcher",
-    "modpack",
-    "pineconemc",
-    "prismlauncher",
-    "prismlauncher-fork",
-    "windows",
-    "pxlcone"
    ]
   },
   {
