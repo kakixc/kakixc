@@ -12,7 +12,7 @@
 
 <a href="https://github.com/kakixc/pxl-meshtastic-firmware"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pxl-meshtastic-firmware-dark.svg"><img src="assets/project-pxl-meshtastic-firmware-light.svg" width="49%" alt="pxl-meshtastic-firmware"></picture></a>&nbsp;<a href="https://github.com/kakixc/PXLPresence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pxlpresence-dark.svg"><img src="assets/project-pxlpresence-light.svg" width="49%" alt="PXLPresence"></picture></a>
 
-<a href="https://github.com/kakixc/PXL-Weather"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pxl-weather-dark.svg"><img src="assets/project-pxl-weather-light.svg" width="49%" alt="PXL-Weather"></picture></a>
+<a href="https://github.com/kakixc/PXL-Weather"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pxl-weather-dark.svg"><img src="assets/project-pxl-weather-light.svg" width="49%" alt="PXL-Weather"></picture></a>&nbsp;<a href="https://github.com/kakixc/pxl-music"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pxl-music-dark.svg"><img src="assets/project-pxl-music-light.svg" width="49%" alt="pxl-music"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
