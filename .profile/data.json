@@ -1,6 +1,6 @@
 {
- "key": "4b7b2cc2",
- "stars": 7,
+ "key": "c0da4dcf",
+ "stars": 8,
  "contributions": 139,
  "repos": 15,
  "followers": 1,
@@ -157,7 +157,7 @@
    "url": "https://github.com/kakixc/PXLNET-Connect",
    "text": "PXLNET Connect is an Android VPN client with VLESS, Hysteria2, XHTTP, Smart Routing, and Expressive DNS.",
    "fork": false,
-   "stars": 3,
+   "stars": 4,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -240,6 +240,26 @@
  ],
  "all": [
   {
+   "name": "PXLNET-Connect",
+   "url": "https://github.com/kakixc/PXLNET-Connect",
+   "text": "PXLNET Connect is an Android VPN client with VLESS, Hysteria2, XHTTP, Smart Routing, and Expressive DNS.",
+   "fork": false,
+   "stars": 4,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-vpn",
+    "hysteria2",
+    "kotlin",
+    "sing-box",
+    "smart-routing",
+    "vless",
+    "vpn",
+    "pxlnet",
+    "pxlnet-connect"
+   ]
+  },
+  {
    "name": "PXL-Cone-Launcher",
    "url": "https://github.com/kakixc/PXL-Cone-Launcher",
    "text": "A modern Minecraft workspace and launcher based on PineconeMC.",
@@ -257,26 +277,6 @@
     "prismlauncher-fork",
     "windows",
     "pxlcone"
-   ]
-  },
-  {
-   "name": "PXLNET-Connect",
-   "url": "https://github.com/kakixc/PXLNET-Connect",
-   "text": "PXLNET Connect is an Android VPN client with VLESS, Hysteria2, XHTTP, Smart Routing, and Expressive DNS.",
-   "fork": false,
-   "stars": 3,
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "android-vpn",
-    "hysteria2",
-    "kotlin",
-    "sing-box",
-    "smart-routing",
-    "vless",
-    "vpn",
-    "pxlnet",
-    "pxlnet-connect"
    ]
   },
   {
